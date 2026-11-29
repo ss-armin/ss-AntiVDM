@@ -1,1 +1,0 @@
-const pair = "newwayhome";
