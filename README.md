@@ -8,10 +8,29 @@ Stop players from killing others by running them over — keep your RP server fa
 
 ![FiveM](https://img.shields.io/badge/FiveM-Resource-F40552?style=for-the-badge&logo=fivem&logoColor=white)
 ![Lua](https://img.shields.io/badge/Lua-5.4-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![Standalone](https://img.shields.io/badge/Framework-Standalone-00B894?style=for-the-badge)
+![All Frameworks](https://img.shields.io/badge/Works_with-ALL_Frameworks-00B894?style=for-the-badge)
 ![Stars](https://img.shields.io/github/stars/ss-armin/ss-AntiVDM?style=for-the-badge&color=F1C40F)
 
 </div>
+
+---
+
+## ✅ Works With Every Framework
+
+> **Whatever framework your server uses — it works.** No setup, no editing, nothing to choose.
+
+| Your server uses... | Does it work? |
+|---|:---:|
+| QBCore | ✅ Yes |
+| Qbox | ✅ Yes |
+| ESX (Legacy & older versions) | ✅ Yes |
+| ox_core | ✅ Yes |
+| vRP | ✅ Yes |
+| ND Core | ✅ Yes |
+| No framework at all | ✅ Yes |
+
+> 💡 **There is no framework setting.** Just install it and start it — that's it.
+> Not sure which framework you have? It doesn't matter. It works either way.
 
 ---
 
@@ -20,7 +39,7 @@ Stop players from killing others by running them over — keep your RP server fa
 - 🛡️ **No run-over damage** — vehicles can't be used as weapons against players on foot
 - 💥 **Optional ramming protection** — also block damage from vehicle rams
 - ⚡ **Optimized** — runs only once per second, minimal resource usage
-- 🔌 **Standalone** — works with QBCore, ESX, vRP or any framework
+- 🔌 **Standalone** — no framework needed, works on every server
 - ⚙️ **Simple config** — turn each protection on or off in one file
 
 ## 📦 Installation
